@@ -8,7 +8,7 @@ import tempfile
 import urllib.request
 from pathlib import Path
 
-HF_REPO = "iroblesrazzaq/tennis-court-detector"
+HF_REPO = "isi2005/tennis-court-detector"
 MODEL_FILE = "court_lines_v1.onnx"
 MODEL_SHA256 = "a18e0ea5f9845a14aa49fe7ae9a37d06dbb193f8616c7d762ea868479c29344e"
 REVISION = "v1.0"  # pinned HF tag; MODEL_SHA256 is checked for this revision
@@ -41,6 +41,7 @@ def default_model_path(revision: str = REVISION) -> Path:
         urllib.request.urlretrieve(url, tmp)
         if revision == REVISION and _sha256(Path(tmp)) != MODEL_SHA256:
             raise RuntimeError(f"checksum mismatch for {url}; delete {path.parent} and retry")
+        os.chmod(tmp, 0o644)  # mkstemp creates 0600
         os.replace(tmp, path)
     finally:
         if os.path.exists(tmp):

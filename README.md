@@ -16,7 +16,7 @@ Part of [Open Tennis](https://github.com/Open-Tennis), a community for open-sour
 pip install git+https://github.com/iroblesrazzaq/tennis-court-detector
 ```
 
-The model (57 MB) downloads from [Hugging Face](https://huggingface.co/iroblesrazzaq/tennis-court-detector) on first use and is cached in `~/.cache/tennis-court-detector` (override with `TENNIS_COURT_CACHE`).
+The model (57 MB) downloads from [Hugging Face](https://huggingface.co/isi2005/tennis-court-detector) on first use and is cached in `~/.cache/tennis-court-detector` (override with `TENNIS_COURT_CACHE`).
 
 ## Quick start
 

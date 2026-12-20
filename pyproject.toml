@@ -23,7 +23,7 @@ test = ["pytest"]
 
 [project.urls]
 Homepage = "https://github.com/iroblesrazzaq/tennis-court-detector"
-Model = "https://huggingface.co/iroblesrazzaq/tennis-court-detector"
+Model = "https://huggingface.co/isi2005/tennis-court-detector"
 
 [project.scripts]
 tennis-court = "tennis_court.cli:main"
