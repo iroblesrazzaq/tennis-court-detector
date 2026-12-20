@@ -1,0 +1,6 @@
+tennis-court-detector
+Copyright 2026 Ismael Robles-Razzaq
+
+This product includes a model whose backbone was initialized from HRNet-W32
+COCO pose weights (https://github.com/HRNet/HRNet-Human-Pose-Estimation, MIT
+License, Copyright (c) Microsoft Corporation).
